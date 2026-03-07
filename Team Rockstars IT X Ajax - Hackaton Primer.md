@@ -43,7 +43,7 @@ The match feed provides, per frame:
 
 - **Players**: a skeleton with *(to date)* **21 body points** per player: ears, nose, shoulders, hips, knees, ankles, heels, toes, …  
 - **Ball**: 3D position and **3D velocity**.
-- **Sampling rate**: `framerate` = **25 / 30 / 50 / 60 Hz** (per match file metadata).
+- **Sampling rate**: `framerate` = **25** (per match file metadata).
 - **Units**:
   - Skeleton point positions: **centimeters** (cm) from the pitch center  
   - Ball position: **centimeters** (cm) from the pitch center  
